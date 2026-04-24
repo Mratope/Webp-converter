@@ -1,0 +1,37 @@
+==========================================
+  ConvertToWebP.bat - Setup Instructions
+==========================================
+
+WHAT IT DOES:
+  Converts all JPG and PNG images in a folder to WebP format
+  at 80% quality, saving them to a "webp_output" subfolder.
+
+ONE-TIME SETUP:
+  This script requires Google's "cwebp" tool. Here's how to get it:
+
+  1. Go to: https://developers.google.com/speed/webp/download
+  2. Download "libwebp" for Windows (the .zip file)
+  3. Extract the zip file
+  4. Inside the extracted folder, find the "bin" folder
+  5. Copy "cwebp.exe" from the bin folder
+
+  Then do ONE of the following:
+    Option A: Place cwebp.exe in the SAME folder as ConvertToWebP.bat
+    Option B: Add the bin folder to your Windows PATH:
+              - Search "Environment Variables" in Windows Start menu
+              - Click "Environment Variables"
+              - Under "User variables", select "Path" and click "Edit"
+              - Click "New" and paste the full path to the bin folder
+              - Click OK on all dialogs
+
+HOW TO USE:
+  1. Double-click ConvertToWebP.bat
+  2. Enter the folder path containing your images
+     (or press Enter to use the folder where the .bat file is located)
+  3. Wait for conversion to finish
+  4. Find your WebP files in the "webp_output" subfolder
+
+NOTES:
+  - Original files are NOT modified or deleted
+  - Quality is set to 80% (a good balance of quality and size)
+  - Typically saves 25-50% file size compared to JPG/PNG
